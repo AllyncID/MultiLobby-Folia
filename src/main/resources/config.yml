@@ -1,0 +1,81 @@
+settings:
+  assign-on-join: true
+  give-selector-on-join: true
+  selector-slot: 4
+  overwrite-selector-slot: true
+  protect-selector-item: true
+  open-menu-on-right-click: true
+  open-menu-on-left-click: false
+  join-setup-delay-ticks: 2
+  clear-inventory-on-join: false
+  clear-armor-on-join: false
+  allow-overflow-when-all-full: true
+  overflow-strategy: ROUND_ROBIN
+  send-auto-join-message: true
+
+menu:
+  title: "<gold><bold>Hub Selector"
+  size: 27
+  fill-empty-slots: true
+  filler-material: GRAY_STAINED_GLASS_PANE
+  filler-name: " "
+  current-hub-glow: true
+  status-lore:
+    players: "<gray>Players: <white><online></white>/<white><max>"
+    current: "<green>You are already here."
+    available: "<yellow>Click to move to this hub."
+    full: "<red>This hub is currently full."
+    overflow: "<gold>All hubs are full, but overflow mode is active."
+    unconfigured: "<red>This hub does not have a valid spawn yet."
+
+selector-item:
+  material: COMPASS
+  amount: 1
+  custom-model-data: 0
+  enchanted-glint: false
+  unbreakable: true
+  name: "<gold><bold>Hub Selector"
+  lore:
+    - "<gray>Right-click to choose a lobby."
+    - "<dark_gray>Current hub: <white><current_hub>"
+
+hubs:
+  hub-1:
+    enabled: true
+    display-name: "<green><bold>Hub 1"
+    icon: LIME_DYE
+    menu-slot: 11
+    max-players: 20
+    spawn:
+      world: world
+      x: 0.5
+      y: 80.0
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+  hub-2:
+    enabled: true
+    display-name: "<yellow><bold>Hub 2"
+    icon: YELLOW_DYE
+    menu-slot: 13
+    max-players: 20
+    spawn:
+      world: world
+      x: 100.5
+      y: 80.0
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+  hub-3:
+    enabled: true
+    display-name: "<red><bold>Hub 3"
+    icon: RED_DYE
+    menu-slot: 15
+    max-players: 20
+    spawn:
+      world: world
+      x: 200.5
+      y: 80.0
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0

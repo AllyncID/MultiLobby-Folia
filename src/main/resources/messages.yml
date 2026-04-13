@@ -1,0 +1,39 @@
+prefix: "<gray>[<gold>MultiLobby<gray>] "
+
+general:
+  no-permission: "<red>You do not have permission to use this."
+  player-only: "<red>Only players can use this command."
+  player-not-found: "<red>That player is not online."
+  invalid-hub: "<red>Unknown hub: <hub>"
+  spawn-not-configured: "<red><hub> does not have a valid spawn configured."
+  no-valid-hubs: "<red>No valid hubs are configured. Please configure at least one enabled hub with a valid spawn."
+  selector-given: "<green>The selector item has been updated."
+  selector-slot-blocked: "<yellow>The selector slot is blocked and could not be replaced."
+  menu-opened-for: "<green>Opened the hub selector menu for <player>."
+
+join:
+  assigned: "<green>You were placed in <hub><green>."
+  assigned-with-status: "<green>You were placed in <hub><green> (<white><online></white>/<white><max></white>)."
+  assigned-overflow: "<gold>All hubs were full, so you were placed in <hub> using overflow balancing."
+
+hub:
+  switched: "<green>You were moved to <hub><green>."
+  switched-overflow: "<gold>All hubs are full, but overflow mode is active. You were moved to <hub>."
+  already-there: "<yellow>You are already assigned to <hub><yellow>."
+  full: "<red><hub> is currently full."
+  all-full-blocked: "<red>All hubs are currently full."
+
+commands:
+  reloaded: "<green>Configuration and messages have been reloaded."
+  setspawn-saved: "<green>Saved the spawn for <hub><green> at your current location."
+  moved-player: "<green>Moved <player> to <hub><green>."
+  status-header: "<gold><bold>Hub Status"
+  status-line: "<gray>- <hub><gray>: <white><online></white>/<white><max></white>"
+  help:
+    - "<gold><bold>MultiLobby Commands"
+    - "<yellow>/multilobby menu [player] <gray>- Open the hub selector menu."
+    - "<yellow>/multilobby selector [player] <gray>- Give or refresh the selector item."
+    - "<yellow>/multilobby setspawn <hub-id> <gray>- Save a hub spawn from your location."
+    - "<yellow>/multilobby move <player> <hub-id> <gray>- Move a player to a hub."
+    - "<yellow>/multilobby status <gray>- View current hub populations."
+    - "<yellow>/multilobby reload <gray>- Reload config and messages."

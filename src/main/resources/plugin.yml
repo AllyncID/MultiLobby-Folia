@@ -1,0 +1,49 @@
+name: MultiLobby
+version: 1.0.0
+main: me.allync.multilobby.MultiLobbyPlugin
+api-version: "1.21"
+author: Allync
+folia-supported: true
+
+commands:
+  multilobby:
+    description: Main command for the MultiLobby plugin.
+    usage: /multilobby
+    aliases: [mlobby, ml]
+
+permissions:
+  multilobby.admin:
+    description: Grants access to all MultiLobby commands.
+    default: op
+    children:
+      multilobby.reload: true
+      multilobby.setspawn: true
+      multilobby.menu.others: true
+      multilobby.selector: true
+      multilobby.selector.others: true
+      multilobby.move: true
+      multilobby.status: true
+  multilobby.reload:
+    description: Allows reloading the plugin configuration.
+    default: op
+  multilobby.setspawn:
+    description: Allows setting a hub spawn at the current location.
+    default: op
+  multilobby.menu:
+    description: Allows opening the hub selector menu.
+    default: true
+  multilobby.menu.others:
+    description: Allows opening the hub selector menu for other players.
+    default: op
+  multilobby.selector:
+    description: Allows receiving the selector item.
+    default: true
+  multilobby.selector.others:
+    description: Allows giving the selector item to other players.
+    default: op
+  multilobby.move:
+    description: Allows moving a player to a specific hub.
+    default: op
+  multilobby.status:
+    description: Allows checking current hub population.
+    default: op
